@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Consolas", "Courier New", monospace;
+  
+  --color-bg: #0C0C0C;
+  --color-surface: #1A1A1A;
+  --color-border: #333333;
+  --color-text-primary: #E0E0E0;
+  --color-text-secondary: #888888;
+  --color-accent-normal: #4CAF50;
+  --color-accent-artifact: #F44336;
+  --color-accent-ui: #2196F3;
+}
+
+@layer utilities {
+  .image-render-pixelated {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+
+  .key-cap {
+    @apply bg-[#333] border border-[#444] rounded px-2 py-1 text-[10px] font-mono text-white;
+    box-shadow: 0 2px 0 #000;
+  }
+
+  .panel-header {
+    @apply px-4 py-3 text-[11px] uppercase tracking-widest text-text-secondary border-b border-border font-bold;
+  }
+}
+
+body {
+  @apply antialiased bg-bg text-text-primary;
+}

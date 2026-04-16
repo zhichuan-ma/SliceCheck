@@ -1,0 +1,6 @@
+{
+  "name": "ABUS Labeling Tool",
+  "description": "A professional tool for labeling Automated Breast Ultrasound (ABUS) data for artifact detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
